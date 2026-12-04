@@ -10,7 +10,7 @@ Final-year B.Tech CSE (Cyber Security) student at Anurag University, Hyderabad. 
 
 ## Also
 
-- **Find Hostel** — co-founder. A hostel booking and management platform incubated by Anurag University, with 60 hostel owners ready to onboard. [Live site](https://find-hostel-abduls-projects-f5c4f31f.vercel.app)
+- **Find Hostel** — co-founder. A hostel booking and management platform incubated by Anurag University, with 60 hostel owners ready to onboard. (Live demo currently behind a Vercel login.)
 
 ## Stack
 
