@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="60" viewBox="0 0 800 60" preserveAspectRatio="none" role="img" aria-label="wave divider">
+  <defs>
+    <linearGradient id="wg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1a7f37" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#1a7f37" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .drift { animation: drift 12s linear infinite; }
+    .drift2 { animation: drift 18s linear infinite reverse; }
+    @keyframes drift { to { transform: translateX(-800px); } }
+  </style>
+  <g class="drift">
+    <path d="M0,32 Q50,12 100,32 T300,32 T500,32 T700,32 T900,32 T1100,32 T1300,32 T1500,32 T1700,32 L1700,60 L0,60 Z" fill="url(#wg)"/>
+  </g>
+  <g class="drift2" opacity="0.5">
+    <path d="M0,40 Q50,26 100,40 T300,40 T500,40 T700,40 T900,40 T1100,40 T1300,40 T1500,40 T1700,40 L1700,60 L0,60 Z" fill="#1a7f37" fill-opacity="0.08"/>
+  </g>
+</svg>
