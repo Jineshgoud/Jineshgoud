@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="300" viewBox="0 0 800 300" role="img" aria-label="neofetch: jinesh goud">
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; font-size: 15px; }
+    .title { font-size: 13px; fill: #656d76; }
+    .logo { fill: #1a7f37; }
+    .name { fill: #1a7f37; font-size: 16px; font-weight: bold; }
+    .sep { fill: #d0d7de; }
+    .key { fill: #1a7f37; }
+    .val { fill: #1f2328; }
+    .fade { opacity: 0; animation: fadeUp 0.5s ease-out forwards; }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+  </style>
+
+  <rect x="8" y="8" width="784" height="284" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+  <circle cx="32" cy="30" r="6" fill="#ff5f56"/>
+  <circle cx="56" cy="30" r="6" fill="#ffbd2e"/>
+  <circle cx="80" cy="30" r="6" fill="#27c93f"/>
+  <text class="title" x="110" y="34">jinesh@aria: ~/neofetch</text>
+  <line x1="24" y1="48" x2="776" y2="48" stroke="#d8dee4" stroke-width="1"/>
+
+  <g class="fade" style="animation-delay: 0.1s">
+    <text class="logo" x="88" y="104">    /\</text>
+    <text class="logo" x="88" y="128">   /  \</text>
+    <text class="logo" x="88" y="152">  / /\ \</text>
+    <text class="logo" x="88" y="176"> / /  \ \</text>
+    <text class="logo" x="88" y="200">/_/    \_\</text>
+    <text class="logo" x="130" y="232" text-anchor="middle" font-size="13" letter-spacing="3">ARIA AI</text>
+  </g>
+  <line x1="240" y1="64" x2="240" y2="276" stroke="#d8dee4" stroke-width="1"/>
+
+  <g class="fade" style="animation-delay: 0.2s">
+    <text class="name" x="268" y="84">jinesh@aria</text>
+  </g>
+  <g class="fade" style="animation-delay: 0.35s">
+    <text class="sep" x="268" y="108">----------------</text>
+  </g>
+  <g class="fade" style="animation-delay: 0.5s">
+    <text x="268" y="132"><tspan class="key">role: </tspan><tspan class="val">founder, aria ai</tspan></text>
+  </g>
+  <g class="fade" style="animation-delay: 0.65s">
+    <text x="268" y="156"><tspan class="key">degree: </tspan><tspan class="val">B.Tech CSE Cyber Security</tspan></text>
+  </g>
+  <g class="fade" style="animation-delay: 0.8s">
+    <text x="268" y="180"><tspan class="key">college: </tspan><tspan class="val">Anurag University, Hyderabad</tspan></text>
+  </g>
+  <g class="fade" style="animation-delay: 0.95s">
+    <text x="268" y="204"><tspan class="key">focus: </tspan><tspan class="val">Ocelot, computer-use agent</tspan></text>
+  </g>
+  <g class="fade" style="animation-delay: 1.1s">
+    <text x="268" y="228"><tspan class="key">languages: </tspan><tspan class="val">Python, TypeScript</tspan></text>
+  </g>
+  <g class="fade" style="animation-delay: 1.25s">
+    <text x="268" y="252"><tspan class="key">stack: </tspan><tspan class="val">LLMs, AI agents, NLP, n8n, Remotion</tspan></text>
+  </g>
+  <g class="fade" style="animation-delay: 1.4s">
+    <text x="268" y="276"><tspan class="key">channel: </tspan><tspan class="val">Dead End (@deadenddocs)</tspan></text>
+  </g>
+</svg>
