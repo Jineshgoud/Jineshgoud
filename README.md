@@ -10,7 +10,8 @@ Final-year B.Tech CSE (Cyber Security) student at Anurag University, Hyderabad. 
 
 ## Also
 
-- **Find Hostel** — co-founder. A hostel booking and management platform incubated by Anurag University, with 60 hostel owners ready to onboard. (Live demo currently behind a Vercel login.)
+- **Find Hostel** — co-founder. A hostel booking and management platform incubated by Anurag University, with 60 hostel owners ready to onboard. [Live site](https://www.find-hostel.in/)
+- **Dead End** — a horror documentary channel about real eerie places in America. Research, script, voice and Remotion animation, built with the video pipeline above. [YouTube](https://www.youtube.com/@deadenddocs)
 
 ## Stack
 
