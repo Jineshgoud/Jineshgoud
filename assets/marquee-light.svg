@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="64" viewBox="0 0 800 64" role="img" aria-label="tech stack marquee">
+  <defs>
+    <clipPath id="bandClip"><rect x="8" y="8" width="784" height="48" rx="12"/></clipPath>
+  </defs>
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; font-size: 13px; fill: #1f2328; }
+    .scroll { animation: scroll 28s linear infinite; }
+    @keyframes scroll { to { transform: translateX(-2240px); } }
+  </style>
+
+  <rect x="4" y="4" width="792" height="56" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+  <g clip-path="url(#bandClip)">
+    <g class="scroll">
+      <g>
+        <g><rect x="8" y="14" width="148" height="36" rx="18" fill="#f6f8fa" stroke="#d0d7de"/><circle cx="28" cy="32" r="5" fill="#3776AB"/><text x="42" y="37">Python</text></g>
+        <g><rect x="168" y="14" width="148" height="36" rx="18" fill="#f6f8fa" stroke="#d0d7de"/><circle cx="188" cy="32" r="5" fill="#3178C6"/><text x="202" y="37">TypeScript</text></g>
+        <g><rect x="328" y="14" width="148" height="36" rx="18" fill="#f6f8fa" stroke="#d0d7de"/><circle cx="348" cy="32" r="5" fill="#F7DF1E"/><text x="362" y="37">JavaScript</text></g>
+        <g><rect x="488" y="14" width="148" height="36" rx="18" fill="#f6f8fa" stroke="#d0d7de"/><circle cx="508" cy="32" r="5" fill="#61DAFB"/><text x="522" y="37">React</text></g>
+        <g><rect x="648" y="14" width="148" height="36" rx="18" fill="#f6f8fa" stroke="#d0d7de"/><circle cx="668" cy="32" r="5" fill="#1f2328"/><text x="682" y="37">Next.js</text></g>
+        <g><rect x="808" y="14" width="148" height="36" rx="18" fill="#f6f8fa" stroke="#d0d7de"/><circle cx="828" cy="32" r="5" fill="#009688"/><text x="842" y="37">FastAPI</text></g>
+        <g><rect x="968" y="14" width="148" height="36" rx="18" fill="#f6f8fa" stroke="#d0d7de"/><circle cx="988" cy="32" r="5" fill="#339933"/><text x="1002" y="37">Node.js</text></g>
+        <g><rect x="1128" y="14" width="148" height="36" rx="18" fill="#f6f8fa" stroke="#d0d7de"/><circle cx="1148" cy="32" r="5" fill="#2496ED"/><text x="1162" y="37">Docker</text></g>
+        <g><rect x="1288" y="14" width="148" height="36" rx="18" fill="#f6f8fa" stroke="#d0d7de"/><circle cx="1308" cy="32" r="5" fill="#F05032"/><text x="1322" y="37">Git</text></g>
+        <g><rect x="1448" y="14" width="148" height="36" rx="18" fill="#f6f8fa" stroke="#d0d7de"/><circle cx="1468" cy="32" r="5" fill="#2088FF"/><text x="1482" y="37">GitHub Actions</text></g>
+        <g><rect x="1608" y="14" width="148" height="36" rx="18" fill="#f6f8fa" stroke="#d0d7de"/><circle cx="1628" cy="32" r="5" fill="#EA4B71"/><text x="1642" y="37">n8n</text></g>
+        <g><rect x="1768" y="14" width="148" height="36" rx="18" fill="#f6f8fa" stroke="#d0d7de"/><circle cx="1788" cy="32" r="5" fill="#0B84F3"/><text x="1802" y="37">Remotion</text></g>
+        <g><rect x="1928" y="14" width="148" height="36" rx="18" fill="#f6f8fa" stroke="#d0d7de"/><circle cx="1948" cy="32" r="5" fill="#10A37F"/><text x="1962" y="37">OpenAI</text></g>
+        <g><rect x="2088" y="14" width="148" height="36" rx="18" fill="#f6f8fa" stroke="#d0d7de"/><circle cx="2108" cy="32" r="5" fill="#336791"/><text x="2122" y="37">PostgreSQL</text></g>
+      </g>
+      <g>
+        <g><rect x="2248" y="14" width="148" height="36" rx="18" fill="#f6f8fa" stroke="#d0d7de"/><circle cx="2268" cy="32" r="5" fill="#3776AB"/><text x="2282" y="37">Python</text></g>
+        <g><rect x="2408" y="14" width="148" height="36" rx="18" fill="#f6f8fa" stroke="#d0d7de"/><circle cx="2428" cy="32" r="5" fill="#3178C6"/><text x="2442" y="37">TypeScript</text></g>
+        <g><rect x="2568" y="14" width="148" height="36" rx="18" fill="#f6f8fa" stroke="#d0d7de"/><circle cx="2588" cy="32" r="5" fill="#F7DF1E"/><text x="2602" y="37">JavaScript</text></g>
+        <g><rect x="2728" y="14" width="148" height="36" rx="18" fill="#f6f8fa" stroke="#d0d7de"/><circle cx="2748" cy="32" r="5" fill="#61DAFB"/><text x="2762" y="37">React</text></g>
+        <g><rect x="2888" y="14" width="148" height="36" rx="18" fill="#f6f8fa" stroke="#d0d7de"/><circle cx="2908" cy="32" r="5" fill="#1f2328"/><text x="2922" y="37">Next.js</text></g>
+        <g><rect x="3048" y="14" width="148" height="36" rx="18" fill="#f6f8fa" stroke="#d0d7de"/><circle cx="3068" cy="32" r="5" fill="#009688"/><text x="3082" y="37">FastAPI</text></g>
+        <g><rect x="3208" y="14" width="148" height="36" rx="18" fill="#f6f8fa" stroke="#d0d7de"/><circle cx="3228" cy="32" r="5" fill="#339933"/><text x="3242" y="37">Node.js</text></g>
+        <g><rect x="3368" y="14" width="148" height="36" rx="18" fill="#f6f8fa" stroke="#d0d7de"/><circle cx="3388" cy="32" r="5" fill="#2496ED"/><text x="3402" y="37">Docker</text></g>
+        <g><rect x="3528" y="14" width="148" height="36" rx="18" fill="#f6f8fa" stroke="#d0d7de"/><circle cx="3548" cy="32" r="5" fill="#F05032"/><text x="3562" y="37">Git</text></g>
+        <g><rect x="3688" y="14" width="148" height="36" rx="18" fill="#f6f8fa" stroke="#d0d7de"/><circle cx="3708" cy="32" r="5" fill="#2088FF"/><text x="3722" y="37">GitHub Actions</text></g>
+        <g><rect x="3848" y="14" width="148" height="36" rx="18" fill="#f6f8fa" stroke="#d0d7de"/><circle cx="3868" cy="32" r="5" fill="#EA4B71"/><text x="3882" y="37">n8n</text></g>
+        <g><rect x="4008" y="14" width="148" height="36" rx="18" fill="#f6f8fa" stroke="#d0d7de"/><circle cx="4028" cy="32" r="5" fill="#0B84F3"/><text x="4042" y="37">Remotion</text></g>
+        <g><rect x="4168" y="14" width="148" height="36" rx="18" fill="#f6f8fa" stroke="#d0d7de"/><circle cx="4188" cy="32" r="5" fill="#10A37F"/><text x="4202" y="37">OpenAI</text></g>
+        <g><rect x="4328" y="14" width="148" height="36" rx="18" fill="#f6f8fa" stroke="#d0d7de"/><circle cx="4348" cy="32" r="5" fill="#336791"/><text x="4362" y="37">PostgreSQL</text></g>
+      </g>
+    </g>
+  </g>
+</svg>
