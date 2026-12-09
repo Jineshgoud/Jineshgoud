@@ -28,7 +28,7 @@ hi, i'm jinesh. final-year B.Tech CSE Cyber Security student at Anurag Universit
   <tr>
     <td width="50%" valign="top">
       <h3>$ what i'm building now</h3>
-      <p><strong>Ocelot</strong>: self-hosted computer-use agent. it operates a computer through a browser. 2,510-test eval suite, shown live at the college showcase on Nov 27, 2026.</p>
+      <p><strong><a href="https://github.com/Jineshgoud/ocelot">Ocelot</a></strong>: self-hosted computer-use agent. it operates a computer through a browser. 2,510-test eval suite, shown live at the college showcase on Nov 27, 2026.</p>
       <p><strong>Voice agent</strong>: trilingual voice agent in Telugu, Hindi and English, on one Pipecat chassis.</p>
       <p><strong>Video pipeline</strong>: the documentary video pipeline behind Dead End, my horror documentary channel.</p>
     </td>
@@ -36,6 +36,7 @@ hi, i'm jinesh. final-year B.Tech CSE Cyber Security student at Anurag Universit
       <h3>$ also</h3>
       <p><strong>Find Hostel</strong>: co-founder. hostel booking and management, incubated by Anurag University. 60 hostel owners ready to onboard. live at <a href="https://www.find-hostel.in/">find-hostel.in</a>.</p>
       <p><strong>Dead End</strong>: horror documentaries about real US places and unfinished stories. <a href="https://www.youtube.com/@deadenddocs">@deadenddocs</a> on YouTube.</p>
+    <p><strong><a href="https://github.com/Jineshgoud/egress-relay">egress-relay</a></strong>: small GitHub Actions relay that fetches a URL on demand and saves the result as an artifact or commits it to the repo.</p>
     </td>
   </tr>
 </table>
