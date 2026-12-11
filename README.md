@@ -1,104 +1,72 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg" />
-  <img alt="jinesh goud, terminal" src="assets/banner.svg" width="100%" />
+  <img alt="jinesh goud" src="assets/banner.svg" width="100%" />
 </picture>
 
-### $ whoami
+# Jinesh Goud
 
-hi, i'm jinesh. final-year B.Tech CSE Cyber Security student at Anurag University, Hyderabad. founder of Aria AI, a one-person AI studio. i build agents that do real work, and i ship them in public.
+Final-year B.Tech CSE (Cyber Security) at Anurag University, Hyderabad. I build AI agents that actually operate a computer, and I ship them in public. Founder of Aria AI.
 
-[LinkedIn](https://www.linkedin.com/in/jinesh-goud-0a2414257/) · [jinesh.app](https://jinesh.app) · [jinesh@jinesh.app](mailto:jinesh@jinesh.app)
+Currently building **[Ocelot](https://github.com/Jineshgoud/ocelot)**: a self-hosted computer-use agent with your model, your computer and your database, and a 2,510-test web eval suite behind it.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/neofetch.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/neofetch-light.svg" />
-  <img alt="neofetch: jinesh goud" src="assets/neofetch.svg" width="100%" />
-</picture>
+[LinkedIn](https://www.linkedin.com/in/jineshgoud) · [jinesh.app](https://jinesh.app) · [jinesh@jinesh.app](mailto:jinesh@jinesh.app)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/wave.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/wave-light.svg" />
-  <img alt="" src="assets/wave.svg" width="100%" />
-</picture>
+---
 
-### $ ./projects
+## What I'm building
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>$ what i'm building now</h3>
-      <p><strong><a href="https://github.com/Jineshgoud/ocelot">Ocelot</a></strong>: self-hosted computer-use agent. it operates a computer through a browser. 2,510-test eval suite, shown live at the college showcase on Nov 27, 2026.</p>
-      <p><strong>Voice agent</strong>: trilingual voice agent in Telugu, Hindi and English, on one Pipecat chassis.</p>
-      <p><strong>Video pipeline</strong>: the documentary video pipeline behind Dead End, my horror documentary channel.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>$ also</h3>
-      <p><strong>Find Hostel</strong>: co-founder. hostel booking and management, incubated by Anurag University. 60 hostel owners ready to onboard. live at <a href="https://www.find-hostel.in/">find-hostel.in</a>.</p>
-      <p><strong>Dead End</strong>: horror documentaries about real US places and unfinished stories. <a href="https://www.youtube.com/@deadenddocs">@deadenddocs</a> on YouTube.</p>
-    <p><strong><a href="https://github.com/Jineshgoud/egress-relay">egress-relay</a></strong>: small GitHub Actions relay that fetches a URL on demand and saves the result as an artifact or commits it to the repo.</p>
-    </td>
-  </tr>
-</table>
+### [Ocelot](https://github.com/Jineshgoud/ocelot) — self-hosted computer-use agent
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/wave.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/wave-light.svg" />
-  <img alt="" src="assets/wave.svg" width="100%" />
-</picture>
+The agent opens a browser, clicks, types, and finishes the task. The whole stack in a repo you run yourself: your model keys, your sandboxes, your Postgres, your phone. Every consequential action routes through an approval gate with an effect key, so a retried action can't be applied twice.
 
-### $ ./stack --list
+It started as a fork of [Rakazo](https://github.com/elie222/rakazo) (Apache 2.0). I rebuilt model resolution, the send path, and the live thinking/step view. Evaluation: a 2,510-test web suite plus 24/24 Playwright end-to-end, shown at the Anurag University showcase on 27 Nov 2026.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/neural-stack.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/neural-stack-light.svg" />
-  <img alt="neural stack map" src="assets/neural-stack.svg" width="100%" />
-</picture>
+`TypeScript` `Postgres` `Prisma` `oRPC` `Playwright` `Docker` `Electron` `Expo` `MCP`
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/marquee.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/marquee-light.svg" />
-  <img alt="tech stack marquee" src="assets/marquee.svg" width="100%" />
-</picture>
+If it saves you from renting someone else's VM, a star on the repo helps more people find it.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/wave.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/wave-light.svg" />
-  <img alt="" src="assets/wave.svg" width="100%" />
-</picture>
+### Trilingual voice agent — Telugu, Hindi, English
 
-### $ ./stats
+One voice on one Pipecat chassis, so switching language is not a handoff to another bot. Built for how people here actually talk: Telugu and Hindi sentences with English nouns dropped in the middle, not three separate assistants.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg" />
-  <img alt="github stats" src="assets/stats.svg" width="100%" />
-</picture>
+`Python` `Pipecat` `STT/TTS` `WebRTC`
 
-### $ ./contributions
+### Dead End — documentary pipeline
 
-<!-- profilescape:start -->
+Horror documentaries about real US places with unfinished stories. The channel is the output; the pipeline behind it is the work: script, narration, motion graphics and render, built on Remotion so an episode is a template and a data file, not a timeline someone drags by hand.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profilescape/3d-dark.svg" />
-  <img src="assets/profilescape/3d-light.svg" alt="3D contribution landscape: 2,034 contributions in the last year" width="100%" />
-</picture>
+[YouTube @deadenddocs](https://www.youtube.com/@deadenddocs) · [Medium](https://medium.com/@jineshgoud67) · `Remotion` `React` `TypeScript`
 
-<!-- profilescape:end -->
+### Find Hostel — [find-hostel.in](https://www.find-hostel.in/)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/github-snake.svg" />
-  <img alt="contribution snake" src="assets/github-snake.svg" width="100%" />
-</picture>
+Co-founder. Hostel booking and management for students in Hyderabad, incubated at Anurag University, with around 60 hostel owners lined up to onboard.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/wave.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/wave-light.svg" />
-  <img alt="" src="assets/wave.svg" width="100%" />
-</picture>
+### [egress-relay](https://github.com/Jineshgoud/egress-relay)
 
-### $ ./latest --feed
+A GitHub Actions relay for machines that cannot reach the internet: trigger a workflow with a URL, get the response back as an artifact or a commit. Public URLs only, nothing else.
+
+`GitHub Actions` `Python` `Shell`
+
+---
+
+## Stack
+
+**Languages** Python · TypeScript · SQL
+**Agents** tool use · evals · MCP · model routing · Pipecat · Playwright
+**Web** React · Next.js · Node · oRPC · Postgres · Prisma
+**Ops** Docker · GitHub Actions · Cloudflare · self-hosted Postgres and runners
+
+---
+
+## Backed by
+
+**Cartesia Startups Grant** — 12 months of Scale: 96M characters a year and $300/month in agent credits (about $7,200 of value, $0 paid).
+**E2B** — $2,000 in compute credits for sandboxed agent runs.
+
+---
+
+## Writing and video
 
 <!-- feed:start -->
 **YouTube, Dead End**
@@ -111,12 +79,10 @@ hi, i'm jinesh. final-year B.Tech CSE Cyber Security student at Anurag Universit
 <sub>auto-updated daily from the Dead End YouTube and Medium feeds</sub>
 <!-- feed:end -->
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/wave.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/wave-light.svg" />
-  <img alt="" src="assets/wave.svg" width="100%" />
-</picture>
+---
 
-### $ ./contact
+## Reach me
 
-best way to reach me is email: [jinesh@jinesh.app](mailto:jinesh@jinesh.app). also on [LinkedIn](https://www.linkedin.com/in/jinesh-goud-0a2414257/) and [jinesh.app](https://jinesh.app).
+Email is best: [jinesh@jinesh.app](mailto:jinesh@jinesh.app). Also [LinkedIn](https://www.linkedin.com/in/jineshgoud) and [jinesh.app](https://jinesh.app).
+
+Open to conversations about agents, evals, and self-hosted infrastructure.
