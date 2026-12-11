@@ -52,17 +52,17 @@ A GitHub Actions relay for machines that cannot reach the internet: trigger a wo
 
 ## Stack
 
-**Languages** Python · TypeScript · SQL
-**Agents** tool use · evals · MCP · model routing · Pipecat · Playwright
-**Web** React · Next.js · Node · oRPC · Postgres · Prisma
-**Ops** Docker · GitHub Actions · Cloudflare · self-hosted Postgres and runners
+- **Languages** — Python · TypeScript · SQL
+- **Agents** — tool use · evals · MCP · model routing · Pipecat · Playwright
+- **Web** — React · Next.js · Node · oRPC · Postgres · Prisma
+- **Ops** — Docker · GitHub Actions · Cloudflare · self-hosted Postgres
 
 ---
 
 ## Backed by
 
-**Cartesia Startups Grant** — 12 months of Scale: 96M characters a year and $300/month in agent credits (about $7,200 of value, $0 paid).
-**E2B** — $2,000 in compute credits for sandboxed agent runs.
+- **Cartesia Startups Grant** — 12 months of Scale: 96M characters a year and $300/month in agent credits (about $7,200 of value, $0 paid).
+- **E2B** — $2,000 in compute credits for sandboxed agent runs.
 
 ---
 
