@@ -8,7 +8,7 @@
 
 Final-year B.Tech CSE (Cyber Security) at Anurag University, Hyderabad. I build AI agents that actually operate a computer, and I ship them in public. Founder of Aria AI.
 
-Currently building **[Ocelot](https://github.com/Jineshgoud/ocelot)**: a self-hosted computer-use agent with your model, your computer and your database, and a 2,510-test web eval suite behind it.
+Currently building **[Ocelot](https://github.com/Jineshgoud/ocelot-agent)**: a self-hosted computer-use agent with your model, your computer and your database, and a 2,510-test web eval suite behind it.
 
 [LinkedIn](https://www.linkedin.com/in/jineshgoud) · [jinesh.app](https://jinesh.app) · [jinesh@jinesh.app](mailto:jinesh@jinesh.app)
 
@@ -16,7 +16,7 @@ Currently building **[Ocelot](https://github.com/Jineshgoud/ocelot)**: a self-ho
 
 ## What I'm building
 
-### [Ocelot](https://github.com/Jineshgoud/ocelot) — self-hosted computer-use agent
+### [Ocelot](https://github.com/Jineshgoud/ocelot-agent) — self-hosted computer-use agent
 
 The agent opens a browser, clicks, types, and finishes the task. The whole stack in a repo you run yourself: your model keys, your sandboxes, your Postgres, your phone. Every consequential action routes through an approval gate with an effect key, so a retried action can't be applied twice.
 
